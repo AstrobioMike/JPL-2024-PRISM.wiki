@@ -1,0 +1,7 @@
+* [**Home**](home)
+* [**Accessing our cloud computers**](accessing-our-cloud-computers)
+* [**Genome assembly overview**](genome-assembly-overview)
+* [**Genome assembly code**](genome-assembly-code)
+* [**Bioinformatics tools used**](bioinformatics-tools-used)
+  * [**Tool install commands**](bioinformatics-tools-used#conda-installations)
+* [**Citing cloud provider**](citing-cloud-provider)
