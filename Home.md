@@ -11,6 +11,10 @@ The bioinformatics portion of the 2024 JPL **P**reparing for **R**esearch in **S
 This wiki serves as the central hub for the computational parts of the 2024 PRISM program 🙂
 
 ---
+> **NOTE**  
+> Prior to our hands-on portion together on April 22nd, it is important that all participants go through the 5 modules of this [Unix Crash Course here](https://astrobiomike.github.io/unix/unix-intro). The first page shows how to access the required computational environment through your web browser 👍  
+
+---
 
 # Wiki contents
 
