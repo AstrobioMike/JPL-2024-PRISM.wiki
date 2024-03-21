@@ -14,7 +14,6 @@ This wiki serves as the central hub for the computational parts of the 2024 PRIS
 
 # Wiki contents
 
-* [**Schedule**](schedule)
 * [**Accessing our cloud computers**](accessing-our-cloud-computers)
 * [**Genome assembly overview**](genome-assembly-overview)
 * [**Genome assembly code**](genome-assembly-code)
