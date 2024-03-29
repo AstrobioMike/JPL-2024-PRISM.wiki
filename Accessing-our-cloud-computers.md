@@ -11,7 +11,7 @@ The computational infrastructure we are using is provided by [ACCESS](https://tw
 
 We are going to access our cloud computers by following the links below (these will only be available during your course). 
 
-**First, find your name in the table(s) at the bottom of this page and click on it to launch our cloud computer in your browser, then scroll back up here to continue.**
+**First, find your name in the table at the bottom of this page and click on it to launch into our cloud computer in your browser (ideally on a new page), then scroll back up here to continue.**
 
 That will open a screen where you need to enter a password, which we will tell you at the time. Then a screen like this will open (minus the blue arrows):
 
