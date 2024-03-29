@@ -128,7 +128,7 @@ conda activate qc
 
 <br>
 
-**Running fastqc on starting reads**
+### Running fastqc on starting reads
 
 ```bash
 fastqc -t 2 -o fastqc-outputs/ raw-reads/*.gz
@@ -186,7 +186,7 @@ We'll look at the fastqc outputs of our quality-filtered reads after we run that
 
 <br>
 
-**Running fastp to quality-filter our reads**
+### Running fastp to quality-filter our reads
 
 > **NOTE**  
 > The `\` characters in codeblocks like below just tell the command-line to ignore the following return character. This is done so we can see all the code without it becoming really long on one line. The entire codeblock can be copied and pasted and it will still work properly with these included 👍
@@ -207,7 +207,7 @@ fastp -i raw-reads/${GENOME_ID}_R1.fastq.gz \
 >   - `-O` - where we specify the output reverse reads
 >   - `--low_complexity_filter` - this filters out reads that have highly repetitive sequences that are likely not biological (described [here](https://github.com/OpenGene/fastp#low-complexity-filter))
 
-Looking at the output, about how many read-pairs were filtered out?
+**Looking at the output, about how many read-pairs were filtered out for your sample?**
 
 We can see this produced new filtered read files located in the output directory we specified:
 
@@ -217,7 +217,7 @@ ls filtered-reads/
 
 <br>
 
-**Running fastqc on filtered reads**
+### Running fastqc on filtered reads
 
 ```bash
 fastqc -t 2 -o fastqc-outputs/ filtered-reads/*.gz
@@ -269,7 +269,7 @@ cp /opt/shared/our-data/processed/${GENOME_ID}/spades-output/contigs.fasta \
 ls assembly/
 ```
 
-**Generating a summary of our assembly**
+### Generating a summary of our assembly
 
 It can be helpful to generate some summary statistics about our assembly. There is no one metric that can tell us if an assembly is good or not, but there are several things that can give us different information about it. Here is a program to generate some of those for our assembly:
 
@@ -298,7 +298,7 @@ column -t -s $'\t' assembly/${GENOME_ID}-assembly-stats.tsv
 > **CODE BREAKDOWN**
 > - `column` - the base command we are using
 >   - `-t` - telling the program to try to make a table
->   - `-s $'\t'` - this is the funny looking way we tell the program the separator it should expect is the tab character
+>   - `-s $'\t'` - this is the funny looking way we have to tell the program the separator it should expect is the tab character
 
 With a microbial genome, if all things were perfect, we would get the entire genome on one single contig. But this isn't really feasible, especially with short-read sequencing like we did here. But still, having fewer, longer contigs is generally speaking a better outcome than having more, shorter contigs. 
 
@@ -316,7 +316,7 @@ When talking about L50 or N50, the "50" is referring to 50% of the total assembl
 
 As mentioned, no metric is perfect for summarizing an assembly, and these numbers are really comparable across assemblies of different samples or genomes (because different genomes will assemble differently based on their content). But these are some of the common things that are used to try to summarize them.
 
-**Filtering out small contigs**
+### Filtering out small contigs
 Some contigs that assembled are likely to be very small, and not that informative. So often we will want to run a filtering step where we remove short contigs. There is no set number that is always appropriate, but using 500 or 1,000 as a minimum length is common. We'll use 1,000 here:
 
 ```bash
@@ -325,7 +325,9 @@ bit-filter-seqs-by-length -i assembly/${GENOME_ID}-full-spades.fasta \
                           -m 1000
 ```
 
-It's not unusual for that to remove a lot of contigs, but since they are small, it's probably not a lot in terms of the total size. Let's run another summary to see how it compares to the original one:
+**What percent of total contigs were retained for your sample?**
+
+It's not unusual for that to remove a lot of contigs, but since they are small, it's probably not a lot in terms of the total size. Let's run another summary of both assemblies (the original and this filtered one) to see how they compare:
 
 ```bash
 bit-summarize-assembly -o assembly/${GENOME_ID}-both-assemblies-stats.tsv \
@@ -348,9 +350,9 @@ column -t -s $'\t' assembly/${GENOME_ID}-both-assemblies-stats.tsv
 >   - `-t` - telling the program to try to make a table
 >   - `-s $'\t'` - this is the funny looking way we tell the program the separator it should expect is the tab character
 
-How long was your initial assembly? And how long is the filtered one?
+**What was the total length of your initial assembly? What is the total length of the filtered one?**
 
-We'll be using the filtered genome moving forward, so we're going to remove the unfiltered one here:
+We'll be using the filtered genome moving forward, so we're going to delete the unfiltered one here (just because having only one in this location simplifies something we run later):
 
 ```bash
 rm assembly/${GENOME_ID}-full-spades.fasta
@@ -409,7 +411,7 @@ cut -f 1-3 checkm2-output/quality_report.tsv | column -t
 
 As we discussed earlier on the [genome assembly overview page](genome-assembly-overview), these estimates are based upon what closely related genomes look like. But biology is messy, and it does what it wants. So these are perfect, and it is not uncommon for a "complete", clean (not-contaminated) genome to have less than 100% estimated completeness and greater than 0% estimated contamination, but they are still very useful summary metrics as to the overall quality. 
 
-What were the estimated completeness and contamination values for your assembly?
+**What were the estimated completeness and contamination values for your assembly?**
 
 Let's deactivate that environment:
 
@@ -454,8 +456,10 @@ cut -f 1,2 gtdb-output/gtdbtk.bac120.summary.tsv | column -t
 
 And we should see the taxonomy at all the standard ranks, from Domain ("d__") down to Species ("s__") – if it was able to classify down to the species level. If our newly sequenced genome isn't similar enough to anything else in the reference database, it may not have a species designation, or genus, and so on, depending on how different it is.
 
+**What taxonomy was assigned to your assembly?**
+
 > **NOTE**  
-> There seems to be a problem with the NCBI site around the time of putting this page together. Genome pages, such as linked below (or [this one](https://www.ncbi.nlm.nih.gov/genome/13517)), seem to be loading blank. So we may not be able to easily look up reference genome sizes through NCBI as demonstrated below. But try that, and feel free to just do an internet search trying to find a reference size of the genome of your taxonomy.
+> Regarding the next paragraph, there seems to be a problem with the NCBI site around the time of putting this page together. Genome pages, such as linked below (or [this one](https://www.ncbi.nlm.nih.gov/genome/13517)), seem to be loading blank. So we may not be able to easily look up reference genome sizes through NCBI as demonstrated below. But try that, and feel free to just do an internet search trying to find a reference size of the genome of your taxonomy.
 
 If you do have a species designation, go to [NCBI's genome page](https://www.ncbi.nlm.nih.gov/genome) and search for that genus and species. If you don't have a species designation, try searching for the genus, or whatever is listed last. If you can get to a page similar [to this](https://www.ncbi.nlm.nih.gov/genome/?term=Bacillus+licheniformis), but that is appropriate for your taxonomy, then you might be able to find a median value for the size of genomes that are stored in NCBI. If so, how does that reported median value compare to the genome assembly size you got? We can see that again in this file:
 
