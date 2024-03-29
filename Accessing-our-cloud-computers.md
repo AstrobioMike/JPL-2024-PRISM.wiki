@@ -40,14 +40,11 @@ Click your name in the table below to access your cloud-computing environment. T
 
 | User | IP | Genome ID | Code to set our genome variable |
 |----|----|:----:|:----:|
-| [Mike Lee](http://149.165.169.90:8000) | 149.165.169.90 | M20201246 | `GENOME_ID="M20201246"` |
+| [Amanda](http://149.165.174.4:8000) | 149.165.174.4 | M2020128 | `GENOME_ID="M2020128"` |
 
 
 ---
 
 <!--
-backups
-
-
-149.165.169.71
+backup IPs
 -->
