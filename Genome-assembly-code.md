@@ -102,7 +102,7 @@ cd ~/genome-assembly
 Previously, we used `mkdir` with just one argument, in order to make one directory. But we can add multiple like this to create them all at once.
 
 ```bash
-mkdir -p raw-reads fastqc-outputs assembly annotations \
+mkdir -p raw-reads fastqc-outputs assembly \
          filtered-reads bakta-output
 ```
 
