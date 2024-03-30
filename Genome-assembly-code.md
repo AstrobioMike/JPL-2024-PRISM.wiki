@@ -117,6 +117,11 @@ ls raw-reads/
 ```
 
 ---
+> **NOTE**  
+> Links to documentation for all the programs we are using and how they were installed, with which versions, can be found on [this page](https://github.com/AstrobioMike/JPL-2024-PRISM/wiki/bioinformatics-tools-used).
+
+---
+
 
 ## Read-quality assessment and filtering
 
