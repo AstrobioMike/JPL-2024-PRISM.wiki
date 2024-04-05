@@ -1,4 +1,5 @@
 * [**Home**](home)
+* [**PRISM Workshop Schedule**](2024-PRISM-Workshop-Schedule)
 * [**Accessing our cloud computers**](accessing-our-cloud-computers)
 * [**Genome assembly overview**](genome-assembly-overview)
 * [**Genome assembly code**](genome-assembly-code)
