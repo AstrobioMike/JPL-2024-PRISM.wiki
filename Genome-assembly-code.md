@@ -307,7 +307,7 @@ column -t -s $'\t' assembly/${GENOME_ID}-assembly-stats.tsv
 
 With a microbial genome, if all things were perfect, we would get the entire genome on one single contig. But this isn't really feasible, especially with short-read sequencing like we did here. But still, having fewer, longer contigs is generally speaking a better outcome than having more, shorter contigs. 
 
-These are just some summary metrics of what this assembly looks like. If we know what organism type our genome comes from, and we have other trusted reference genomes for that organism type, would could get an idea here of if it looks like we have the whole genome (which we'll try to do a little later). We can also see the size of the largest and smallest contigs recovered.
+These are just some summary metrics of what this assembly looks like. If we know what organism type our genome comes from, and we have other trusted reference genomes for that organism type, we could get an idea here of if it looks like we have the whole genome (which we'll try to do a little later). We can also see the size of the largest and smallest contigs recovered.
 
 N50 and L50 are two common summary metrics of an assembly, which seem more confusing than they are at first. The [wikipedia page](https://en.wikipedia.org/wiki/N50,_L50,_and_related_statistics) gives a concise example that is slightly paraphrased here:
 
