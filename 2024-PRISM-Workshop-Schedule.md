@@ -1,11 +1,11 @@
 ## Pre-workshop Office Hours
 
-All participants are required to complete all 5 modules of the [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) before the start of the workshop on April 22nd.
+All participants are required to complete all 5 modules of the [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) BEFORE the start of the workshop on April 22nd.
 
 We will host office hours on the following days to answer any questions about the [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro):
 
 | **Date**   | **Time (CT)**   | **Location**   |
-|:----------:|:---------------:|:--------------:|
+|:-----------|:---------------:|:--------------:|
 | Thursday, 4/11 | 12pm - 1pm | Microsoft Teams (see calendar invite from Lisa) |
 | Friday, 4/12 | 11am - 12pm | Microsoft Teams (see calendar invite from Lisa) |
 | Thursday, 4/18 | 12pm - 2pm | Microsoft Teams (see calendar invite from Lisa) |
@@ -15,10 +15,10 @@ We will host office hours on the following days to answer any questions about th
 
 ## Workshop Schedule
 
-**The Workshop will take place on Monday, April 22nd from 9am CT to 3pm CT**
+**The Workshop will take place on Monday, April 22nd from 9am - 3pm CT**
 
 | **Time (CT)**       | **Activity**        |
-|:-------------:|:-------------:|
+|:--------------|:-------------:|
 | 9:00 am - 9:15 am | [Intro](home) / Questions from Unix Crash Course |
 | 9:15 am - 9:30 am | [Accessing our cloud computers](accessing-our-cloud-computers) |
 | 9:30 am - 10:30 am | [Genome assembly overview](genome-assembly-overview) |
