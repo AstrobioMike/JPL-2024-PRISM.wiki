@@ -23,5 +23,5 @@ This wiki serves as the central hub for the computational parts of the 2024 PRIS
 * [**Genome assembly overview**](genome-assembly-overview)
 * [**Genome assembly code**](genome-assembly-code)
 * [**Bioinformatics tools used**](bioinformatics-tools-used)
-* [**Tool install commands**](bioinformatics-tools-used#conda-installations)
+  * [**Tool install commands**](bioinformatics-tools-used#conda-installations)
 * [**Citing cloud provider**](citing-cloud-provider)
