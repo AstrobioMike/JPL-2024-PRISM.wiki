@@ -1,4 +1,4 @@
-## Pre-workshop Office Hours
+## Pre-Workshop Office Hours
 
 All participants are required to complete all 5 modules of the [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro) BEFORE the start of the workshop on April 22nd.
 
@@ -10,6 +10,8 @@ We will host office hours on the following days to answer any questions about th
 | Friday, 4/12 | 11am - 12pm | Microsoft Teams (see calendar invite from Lisa) |
 | Thursday, 4/18 | 12pm - 2pm | Microsoft Teams (see calendar invite from Lisa) |
 | Friday, 4/19 | 12pm - 1pm | Microsoft Teams (see calendar invite from Lisa) |
+
+<br>
 
 ---
 
