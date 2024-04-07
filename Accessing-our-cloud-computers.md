@@ -47,6 +47,7 @@ Click your name in the table below to access your cloud-computing environment. T
 | [Lisa](http://149.165.169.116:8000) | 149.165.169.116 | M20201246 | `GENOME_ID="M20201246"` |
 | [Mike](http://149.165.171.209:8000) | 149.165.171.209 | M20201254 | `GENOME_ID="M20201254"` |
 
+<!--
 
 **TEMP**  
 Genomes to be used:
@@ -81,7 +82,7 @@ M20203852
 M20203853
 M20203858
 
-
+-->
 
 ---
 
