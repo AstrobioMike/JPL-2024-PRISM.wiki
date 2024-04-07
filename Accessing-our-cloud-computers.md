@@ -38,13 +38,56 @@ And now we're ready to rock 🙂
 
 Click your name in the table below to access your cloud-computing environment. To open it in a new tab and keep this page here, use `CMD + click` on Mac or `CTRL + click` on Windows. 
 
+**TEMP**  
 | User | IP | Genome ID | Code to set our genome variable |
 |----|----|:----:|:----:|
+| [Akemi](http://149.165.168.212:8000) | 149.165.168.212 | M20201228 | `GENOME_ID="M20201228"` |
 | [Amanda](http://149.165.174.4:8000) | 149.165.174.4 | M2020128 | `GENOME_ID="M2020128"` |
+| [Caressa](http://149.165.174.131:8000) | 149.165.174.131 | M20201244 | `GENOME_ID="M20201244"` |
+| [Lisa](http://149.165.169.116:8000) | 149.165.169.116 | M20201246 | `GENOME_ID="M20201246"` |
+| [Mike](http://149.165.171.209:8000) | 149.165.171.209 | M20201254 | `GENOME_ID="M20201254"` |
+
+
+**TEMP**  
+Genomes to be used:
+M20201228
+M20201244
+M20201246
+M20201254
+M20201256
+M20201265
+M20201273
+M2020128
+M20201281
+M20201282
+M20201293
+M2020135
+M20201983
+M2020201
+M2020207
+M20202087
+M2020218
+M2020254
+M20202679
+M20202913
+M20203161
+M20203346
+M2020341
+M20203528
+M20203617
+M20203649
+M20203695
+M20203852
+M20203853
+M20203858
+
 
 
 ---
 
 <!--
+**NOTE MIKE**  
+Don't give anyone M2020424, as it has an estimated contamination/redundancy of 87%, and no time to look into why currently.
+
 backup IPs
 -->
