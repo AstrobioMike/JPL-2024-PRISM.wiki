@@ -463,10 +463,16 @@ And we should see the taxonomy at all the standard ranks, from Domain ("d__") do
 
 **What taxonomy was assigned to your assembly?**
 
-> **NOTE**  
-> Regarding the next paragraph, there seems to be a problem with the NCBI site around the time of putting this page together. Genome pages, such as linked below (or [this one](https://www.ncbi.nlm.nih.gov/genome/13517)), seem to be loading blank. So we may not be able to easily look up reference genome sizes through NCBI as demonstrated below. But try that, and feel free to just do an internet search trying to find a reference size of the genome of your taxonomy.
+If you do have a species designation, go to [NCBI's genome page](https://www.ncbi.nlm.nih.gov/genome) and search for that genus and species. If you don't have a species designation, try searching for the genus, or whatever is listed last. If you can get to a page similar [to this](https://www.ncbi.nlm.nih.gov/datasets/genome/?taxon=76853), but that is appropriate for your taxonomy, then you might be able to scan across a table looking at some reference genome sizes reported for that organism type, such as this example here for *Solibacillus silvestris*:
 
-If you do have a species designation, go to [NCBI's genome page](https://www.ncbi.nlm.nih.gov/genome) and search for that genus and species. If you don't have a species designation, try searching for the genus, or whatever is listed last. If you can get to a page similar [to this](https://www.ncbi.nlm.nih.gov/genome/?term=Bacillus+licheniformis), but that is appropriate for your taxonomy, then you might be able to find a median value for the size of genomes that are stored in NCBI. If so, how does that reported median value compare to the genome assembly size you got? We can see that again in this file:
+<p align="center">
+<img src="https://github.com/AstrobioMike/JPL-2024-PRISM/assets/13923308/79476370-d2e3-4cc8-8bdd-aba8cbbaf279">
+</p>
+<br>
+
+Don't worry if you have trouble finding an NCBI page helpful for your organism type, some may not be available.
+
+If you are able to find some reference sizes, how do those reported size values compare to the genome assembly size you got? We can see that again in this file:
 
 ```bash
 column -t -s $'\t' assembly/${GENOME_ID}-both-assemblies-stats.tsv
