@@ -45,7 +45,6 @@ Click your name in the table below to access your cloud-computing environment. T
 | [Amanda](http://149.165.174.4:8000) | 149.165.174.4 | M2020128 | `GENOME_ID="M2020128"` |
 | [Caressa](http://149.165.174.131:8000) | 149.165.174.131 | M20201244 | `GENOME_ID="M20201244"` |
 | [Lisa](http://149.165.169.116:8000) | 149.165.169.116 | M20201246 | `GENOME_ID="M20201246"` |
-| [Mike](http://149.165.171.209:8000) | 149.165.171.209 | M20201254 | `GENOME_ID="M20201254"` |
 
 <!--
 
