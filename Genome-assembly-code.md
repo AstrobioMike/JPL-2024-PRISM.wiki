@@ -472,7 +472,7 @@ If you do have a species designation, go to [NCBI's genome page](https://www.ncb
 
 Don't worry if you have trouble finding an NCBI page helpful for your organism type, some may not be available.
 
-If you are able to find some reference sizes, how do those reported size values compare to the genome assembly size you got? We can see that again in this file:
+If you are able to find some reference sizes, how do those reported size values compare to the genome assembly size you got? We can see that again in this file (called "Total length" here):
 
 ```bash
 column -t -s $'\t' assembly/${GENOME_ID}-both-assemblies-stats.tsv
