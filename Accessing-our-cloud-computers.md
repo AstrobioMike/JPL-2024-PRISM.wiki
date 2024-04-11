@@ -38,7 +38,10 @@ And now we're ready to rock 🙂
 
 Click your name in the table below to access your cloud-computing environment. To open it in a new tab and keep this page here, use `CMD + click` on Mac or `CTRL + click` on Windows. 
 
-**TEMP**  
+**COMING SOON!**
+
+<!--
+
 | User | IP | Genome ID | Code to set our genome variable |
 |----|----|:----:|:----:|
 | [Akemi](http://149.165.168.212:8000) | 149.165.168.212 | M20201228 | `GENOME_ID="M20201228"` |
@@ -46,7 +49,6 @@ Click your name in the table below to access your cloud-computing environment. T
 | [Caressa](http://149.165.174.131:8000) | 149.165.174.131 | M20201244 | `GENOME_ID="M20201244"` |
 | [Lisa](http://149.165.169.116:8000) | 149.165.169.116 | M20201246 | `GENOME_ID="M20201246"` |
 
-<!--
 
 **TEMP**  
 Genomes to be used:
