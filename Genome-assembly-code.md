@@ -315,7 +315,7 @@ Let's say we have an assembly that is a total of 54 bases, made up of 9 contigs,
 
 When talking about L50 or N50, the "50" is referring to 50% of the total assembly. 50% of this example is `54 * 0.5 = 27`. So with that marker of 27 bases in mind, let's break each of these down:
 
-- *L50 is a statistic stating that 50% of the entire assembly is contained in X of the largest contigs.* So if the length we need to meet or exceed is 27, we would add up the longest contigs until we cross that number - which would be `10 + 9 + 8 = 27`. Thus, 50% of the assembly is held in 3 contigs, so the L50 would be 3.
+- *L50 is a statistic stating that 50% of the entire assembly is contained in `X` of the largest contigs.* So if the length we need to meet or exceed is 27, we would add up the longest contigs until we cross that number - which would be `10 + 9 + 8 = 27`. Thus, 50% of the assembly is held in 3 contigs, so the L50 would be 3.
 
 - *N50 is a statistic stating that 50% of the entire assembly is contained in contigs with `X` length or larger.* We know from above that 3 contigs are needed to reach that 50%-of-the-assembly threshold, so here we just want to report the length of the shortest of those. So the N50 would be `8` (which is the size of the contig, along with all larger contigs, that contains at least 50% of the total assembly).
 
