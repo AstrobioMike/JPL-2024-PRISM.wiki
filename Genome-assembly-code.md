@@ -99,7 +99,7 @@ cd ~/genome-assembly
 
 **Making some of the directories we are going to use to keep our files organized**
 
-Previously, we used `mkdir` with just one argument, in order to make one directory. But we can add multiple like this to create them all at once.
+Previously, we used `mkdir` with just one argument, in order to make one directory. But we can add multiple arguments like this to create all the directories at once.
 
 ```bash
 mkdir -p raw-reads fastqc-outputs assembly \
