@@ -498,7 +498,7 @@ conda deactivate
 
 ## Annotating our genome
 
-As we discussed on the [Genome assembly overview page](genome-assembly-overview), genome annotation involves identifying where features like genes are located, and then can also involve trying to functionally annotate those features, like adding what we think a particular gene might do. 
+As we discussed on the [Genome assembly overview page](genome-assembly-overview), genome annotation involves identifying where features like genes are located, and can also involve trying to functionally annotate those features, like adding what we think a particular gene might do. 
 
 This is another step that can take up to 30 minutes for some of our genomes, so instead of running it live, we are going to copy over the primary output table to take a look at it, but here is how we would activate the environment it is in and run it:
 
@@ -515,7 +515,7 @@ This is another step that can take up to 30 minutes for some of our genomes, so 
 
 Details of the `bakta` workflow can be found [here](https://github.com/oschwengers/bakta#annotation-workflow).
 
-This produces quite a few outputs, mostly multiple formats of the annotations that might be useful to have for different downstream programs. But here is copying over the primary output table the above command produced:
+This produces quite a few outputs, mostly multiple formats of the annotations that might be useful to have for different downstream programs. Here we will copy over the primary output table produced by the above command:
 
 ```bash
 cp /opt/shared/our-data/processed/${GENOME_ID}/bakta-output/${GENOME_ID}-spades.tsv \
