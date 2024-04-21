@@ -38,7 +38,7 @@ Sequencers attempt to read the "sequence" of DNA letters, the As, Ts, Cs, and Gs
 <br>
 
 ### Fastq format
-The data we get back from the sequencer, what we'd call our "raw reads", is in what's known as [fastq format](https://en.wikipedia.org/wiki/FASTQ_format). This has the sequence information and the quality information packaged together. Each "read" is comprised of four lines in this format, so one read entry would look like this:
+The data we get back from the sequencer, what we call our "raw reads", is in what's known as [fastq format](https://en.wikipedia.org/wiki/FASTQ_format). This has the sequence information and the quality information packaged together. Each "read" is comprised of four lines in this format, so one read entry would look like this:
 
 ```
 @read_1
