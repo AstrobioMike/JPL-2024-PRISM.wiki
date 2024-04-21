@@ -62,13 +62,13 @@ fastqc --version
 
 It will give us a command-not-found error.
 
-If we first enter the conda environment that holds that program, then the computer is able to find it. This happens to be in an environment called `qc`, here is how we activate it:
+If we first enter into the conda environment that holds that program, then the computer is able to find it. The `fastqc` program happens to be in an environment called `qc`, and here is how we activate it:
 
 ```bash
 conda activate qc
 ```
 
-Now we can use the program, here just checking the version again:
+Now we can use the program. Let's first just try to check the version again:
 
 ```bash
 fastqc --version
