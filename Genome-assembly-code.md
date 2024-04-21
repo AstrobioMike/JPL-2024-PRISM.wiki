@@ -108,7 +108,7 @@ mkdir -p raw-reads fastqc-outputs assembly \
 
 The `-p` option just tells it to do it without reporting an error to us if a directory exists already, which can be helpful if we end up running this line again for any reason.
 
-**Copying over the starting reads**
+**Copying over the starting reads**  
 Remember from the Unix Introduction that the `?` represents any character, so this will grab both the the R1 file and the R2 file for our reads and copy them into the location specified by the last positional argument.
 
 ```bash
