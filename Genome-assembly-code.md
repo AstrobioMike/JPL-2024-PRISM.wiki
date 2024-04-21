@@ -185,7 +185,7 @@ It's also not uncommon to see a warning or error on the [Per sequence GC content
 
 A warning or error for [Sequence duplication levels](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/8%20Duplicate%20Sequences.html) is also expected with many types of data, including our data here. This by itself would not necessarily be a cause for concern, unless maybe it were accompanied by a failure in the [Adapter content module](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/10%20Adapter%20Content.html) for example. 
 
-The [Adapter content module](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/10%20Adapter%20Content.html) searches for the presence of commonly used adapter sequences (which are entirely technical and not biologically meaningful). If we do have an adapter content problems right now, it is likely they will be trimmed automatically by the quality filtering program we are going to use.
+The [Adapter content module](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/10%20Adapter%20Content.html) searches for the presence of commonly used adapter sequences (which are entirely technical and not biologically meaningful). If we do have an adapter content problem right now, it is likely they will be trimmed automatically by the quality filtering program we are going to use.
 
 We'll look at the fastqc outputs of our quality-filtered reads after we run that program to see if/how they changed.
 
