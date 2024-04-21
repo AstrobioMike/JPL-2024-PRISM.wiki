@@ -488,7 +488,7 @@ If you are able to find some reference sizes, how do those reported size values 
 column -t -s $'\t' assembly/${GENOME_ID}-both-assemblies-stats.tsv
 ```
 
-And deactivating that environment:
+Now we can deactivate that environment:
 
 ```bash
 conda deactivate
