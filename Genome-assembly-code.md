@@ -333,6 +333,13 @@ bit-filter-seqs-by-length -i assembly/${GENOME_ID}-full-spades.fasta \
                           -m 1000
 ```
 
+> **CODE BREAKDOWN**
+> - `bit-filter-seqs-by-length` - the base command we are using
+>   - `-i` - where we specify the input file name
+>   - `-o` - where we specify the output file name
+>   - `-m` - specify the minimum contig length to keep
+
+
 **What percent of total contigs were retained for your sample?**
 
 It's not unusual for that to remove a lot of contigs, but since they are small, it's probably not a lot in terms of the total size. Let's run another summary of both assemblies (the original and this filtered one) to see how they compare:
