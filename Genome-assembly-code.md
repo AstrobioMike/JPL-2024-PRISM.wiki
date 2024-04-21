@@ -424,7 +424,7 @@ cut -f 1-3 checkm2-output/quality_report.tsv | column -t
 > - `| column` - then we are "piping" the output of the `cut` command into the `column` command to try to format things a little more nicely for readability
 >   - `-t` - telling the `column` program to try to make a table (we didn't need the `-s $'\t'` here because there are no spaces in the file, so separating on only "whitespace", the default, works)
 
-As we discussed earlier on the [genome assembly overview page](genome-assembly-overview), these estimates are based upon what closely related genomes look like. But biology is messy, and it does what it wants. So these are perfect, and it is not uncommon for a "complete", clean (not-contaminated) genome to have less than 100% estimated completeness and greater than 0% estimated contamination, but they are still very useful summary metrics as to the overall quality. 
+As we discussed earlier on the [genome assembly overview page](genome-assembly-overview), these estimates are based upon what closely related genomes look like. But biology is messy, and it does what it wants. So these are not perfect, and it is not uncommon for a "complete", clean (not-contaminated) genome to have less than 100% estimated completeness and greater than 0% estimated contamination, but they are still very useful summary metrics as to the overall quality. 
 
 **What were the estimated completeness and contamination values for your assembly?**
 
