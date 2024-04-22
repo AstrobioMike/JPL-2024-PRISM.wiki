@@ -23,9 +23,9 @@ We will host office hours on the following days to answer any questions about th
 |:--------------|:-------------:|
 | 9:00 am - 9:15 am | [Intro](home) / Questions from Unix Crash Course |
 | 9:15 am - 9:30 am | [Accessing our cloud computers](accessing-our-cloud-computers) |
-| 9:30 am - 10:30 am | [Genome assembly overview](genome-assembly-overview) |
-| 10:30 am - 10:45 am | BREAK |
-| 10:45 am - 12:00 pm | [Genome assembly code](genome-assembly-code) |
+| 9:30 am - 10:40 am | [Genome assembly overview](genome-assembly-overview) |
+| 10:40 am - 10:55 am | BREAK |
+| 10:55 am - 12:00 pm | [Genome assembly code](genome-assembly-code) |
 | 12:00 pm - 1:00 pm | LUNCH |
 | 1:00 pm - 2:00 pm | [Genome assembly code](genome-assembly-code) continued |
 | 2:00 pm - 2:10 pm | BREAK |
