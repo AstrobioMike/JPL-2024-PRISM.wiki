@@ -7,6 +7,7 @@
 **Page Contents**
 - [A super-quick introduction to conda](a-super-quick-introduction-to-conda)
 - [Setting up our starting environment](#setting-up-our-starting-environment)
+- [WGS Pipeline Overview](#whole-genome-sequencing-wgs-pipeline-overview)
 - [Read-quality assessment and filtering](#read-quality-assessment-and-filtering)
 - [Running the assembly](#running-the-assembly)
 - [Estimating the genome assembly quality](#estimating-the-genome-assembly-quality)
@@ -125,6 +126,11 @@ ls raw-reads/
 
 ---
 
+## Whole Genome Sequencing (WGS) Pipeline Overview
+
+<a href="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline.png"><img width="95%" src="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline.png"></a>  
+
+---
 
 ## Read-quality assessment and filtering
 
@@ -137,6 +143,9 @@ conda activate qc
 <br>
 
 ### Running fastqc on starting reads
+
+<a href="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_raw.png"><img width="95%" src="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_raw.png"></a>  
+
 
 ```bash
 fastqc -t 2 -o fastqc-outputs/ raw-reads/*.gz
@@ -196,6 +205,9 @@ We'll look at the fastqc outputs of our quality-filtered reads after we run that
 
 ### Running fastp to quality-filter our reads
 
+<a href="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_filter.png"><img width="95%" src="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_filter.png"></a>  
+
+
 > **NOTE**  
 > The `\` characters in codeblocks like below just tell the command-line to ignore the following return character. This is done so we can see all the code without it becoming really long on one line. The entire codeblock can be copied and pasted and it will still work properly with these included 👍
 
@@ -242,6 +254,10 @@ conda deactivate
 ---
 
 ## Running the assembly
+
+<a href="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_assemble.png"><img width="95%" src="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_assemble.png"></a>  
+
+
 Now that we've done some generic quality filtering of our reads, we can proceed with the process of assembling our genome. As discussed, this is involves finding overlapping segments of our reads and stitching them together to make longer stretches of DNA called contigs. 
 
 First we are activating our environment that holds the programs we need:
@@ -438,6 +454,9 @@ conda deactivate
 
 ## Assigning a genome-level taxonomy
 
+<a href="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_taxonomy.png"><img width="95%" src="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_taxonomy.png"></a>  
+
+
 Here we will use the Genome Taxonomy Database (a comprehensive bacterial and archaeal taxonomic database) to assign taxonomy to our isolate genome. 
 
 This might take only about 10 seconds or up to maybe a few minutes for some of our genomes (depending on how similar our genome is to the genomes in the reference database). Here is how we can activate the conda environment and then run the program:
@@ -497,6 +516,9 @@ conda deactivate
 ---
 
 ## Annotating our genome
+
+<a href="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_annotate.png"><img width="95%" src="https://github.com/AstrobioMike/JPL-2024-PRISM/blob/main/images/WGS_pipeline_annotate.png"></a>  
+
 
 As we discussed on the [Genome assembly overview page](genome-assembly-overview), genome annotation involves identifying where features like genes are located, and can also involve trying to functionally annotate those features, like adding what we think a particular gene might do. 
 
