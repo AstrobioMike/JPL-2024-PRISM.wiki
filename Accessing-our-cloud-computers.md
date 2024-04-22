@@ -5,7 +5,7 @@
 ---
 
 #### Thanks to ACCESS and Jetstream2!  
-The computational infrastructure we are using is provided by [ACCESS](https://twitter.com/ACCESSforCI) and [Jetstream2](https://twitter.com/jetstream_cloud). An "Explore ACCESS" request was submitted through the [ACCESS allocations portal](https://allocations.access-ci.org/), and resources were utilized on the [Jetstream2](https://jetstream-cloud.org/) system. Please do not forget to [cite them](citing-cloud-provider) if appropriate anywhere.
+The computational infrastructure we are using is provided by [ACCESS](https://access-ci.org/) and [Jetstream2](https://support.access-ci.org/affinity-groups/jetstream-2). An "Explore ACCESS" request was submitted through the [ACCESS allocations portal](https://allocations.access-ci.org/), and resources were utilized on the [Jetstream2](https://jetstream-cloud.org/) system. Please do not forget to [cite them](citing-cloud-provider) if appropriate anywhere.
 
 ---
 
