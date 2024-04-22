@@ -38,11 +38,7 @@ And now we're ready to rock 🙂
 
 Click your name in the table below to access your cloud-computing environment. To open it in a new tab and keep this page here, use `CMD + click` on Mac or `CTRL + click` on Windows. 
 
-**COMING SOON!**
-| User | IP | Genome ID | Code to set our genome variable |
-|----|----|:----:|:----:|
 
-<!--
 | User | IP | Genome ID | Code to set our genome variable |
 |----|----|:----:|:----:|
 | [Adrian Rhoden](http://149.165.174.152:8000) | 149.165.174.152 | M20201228 | `GENOME_ID="M20201228"` |
@@ -72,7 +68,6 @@ Click your name in the table below to access your cloud-computing environment. T
 | [Tyhane Bedgood](http://149.165.175.14:8000) | 149.165.175.14 | M20203617 | `GENOME_ID="M20203617"` |
 | [Winner Igbogbo](http://149.165.174.4:8000) | 149.165.174.4 | M20203649 | `GENOME_ID="M20203649"` |
 
--->
 
 ---
 
